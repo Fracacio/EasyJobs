@@ -12,18 +12,18 @@ public class Job {
     private Long id;
 
     private String name;
-    private String desc;
+    private String description;
     private String req;
     private String company_name;
-    private String job_URL;
+    private String jobURL;
     private Platforms platform;
 
-    public Job(String name, String desc, String req, String company_name, String job_URL, Platforms platform) {
+    public Job(String name, String description, String req, String company_name, String jobURL, Platforms platform) {
         this.name = name;
-        this.desc = desc;
+        this.description = description;
         this.req = req;
         this.company_name = company_name;
-        this.job_URL = job_URL;
+        this.jobURL = jobURL;
         this.platform = platform;
     }
 
@@ -45,12 +45,12 @@ public class Job {
         this.name = name;
     }
 
-    public String getDesc() {
-        return desc;
+    public String getDescription() {
+        return description;
     }
 
-    public void setDesc(String desc) {
-        this.desc = desc;
+    public void setDescription(String description) {
+        this.description = description;
     }
 
     public String getReq() {
@@ -69,12 +69,12 @@ public class Job {
         this.company_name = company_name;
     }
 
-    public String getJob_URL() {
-        return job_URL;
+    public String getJobURL() {
+        return jobURL;
     }
 
-    public void setJob_URL(String job_URL) {
-        this.job_URL = job_URL;
+    public void setJobURL(String jobURL) {
+        this.jobURL = jobURL;
     }
 
     public Platforms getPlatform() {
